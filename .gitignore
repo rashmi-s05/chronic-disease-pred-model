@@ -1,0 +1,36 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+*.env
+.venv/
+venv/
+
+# --- Jupyter ---
+*.ipynb
+.ipynb_checkpoints/
+
+# --- Data files ---
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+
+# --- MLflow & Artifacts ---
+mlruns/
+mlartifacts/
+mlflow_tracking/
+artifacts/
+runs/
+models/
+
+# --- IDE & Misc ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Docker ---
+*.log
