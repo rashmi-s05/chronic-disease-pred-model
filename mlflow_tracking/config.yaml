@@ -1,0 +1,2 @@
+experiment_name: "heart-disease-prediction"
+tracking_uri: "http://host.docker.internal:5000"

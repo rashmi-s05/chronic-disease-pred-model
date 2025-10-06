@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+xgboost
+mlflow
+pyyaml
+sagemaker
+boto3
+fastapi
+uvicorn
+joblib
+boto3
